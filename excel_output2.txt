@@ -1,0 +1,406 @@
+=== ส่งงาน Report ALL FORMULAS ===
+C8: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1sg*")
++SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1mova*")
++SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1hoa*") | VALUE=11899958.589999998
+D8: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1sg*")
++SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1mova*")
++SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1hoa*") | VALUE=9733153
+E8: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1sg*")
++SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1mova*")
++SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1hoa*") | VALUE=10720
+F8: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1sg*")
++SUMIFS(Active!B:B,Active!$A:$A,"ufac1mova*")
++SUMIFS(Active!B:B,Active!$A:$A,"ufac1hoa*") | VALUE=5481
+J10: FORMULA=TODAY()-1 | VALUE=46237
+D12: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(""https://docs.google.com/spreadsheets/d/15VBe5KEzEzpSy5yTh5ZY3VBOqPxB5C-fhbeWnATVoW4/edit?gid=362769706#gid=362769706"",""สรุป NEW USER!D4:E9"")"),15) | VALUE=15
+E12: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),5) | VALUE=5
+D13: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+E13: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D14: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),5) | VALUE=5
+E14: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D15: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+E15: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D16: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),1) | VALUE=1
+E16: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D17: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+E17: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),1) | VALUE=1
+D18: FORMULA=Member!Q2 | VALUE=91
+D19: FORMULA=SUMPRODUCT(--(ISNUMBER(SEARCH("ufac1sg", Daily!C:C)) + ISNUMBER(SEARCH("ufac1hoa", Daily!C:C)) + ISNUMBER(SEARCH("ufac1mov", Daily!C:C)))) | VALUE=132
+C28: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1st*") | VALUE=545783.9
+D28: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1st*") | VALUE=402549
+E28: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1st*") | VALUE=100
+F28: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1st*") | VALUE=188
+J30: FORMULA=TODAY()-1 | VALUE=46237
+D32: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(""15VBe5KEzEzpSy5yTh5ZY3VBOqPxB5C-fhbeWnATVoW4"",""สรุป NEW USER!d20:E20"")"),0) | VALUE=0
+E32: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D33: FORMULA=Member!Q3 | VALUE=0
+D34: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1st*", Daily!C:C)))) | VALUE=0
+C43: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1pp*") | VALUE=12228.14
+D43: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1pp*") | VALUE=17490
+E43: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1pp*") | VALUE=0
+F43: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1pp*") | VALUE=11
+J45: FORMULA=TODAY()-1 | VALUE=46237
+D47: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(""15VBe5KEzEzpSy5yTh5ZY3VBOqPxB5C-fhbeWnATVoW4"",""สรุป NEW USER!d28:E29"")"),0) | VALUE=0
+E47: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D48: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+E48: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D49: FORMULA=Member!Q4 | VALUE=0
+D50: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1pp*", Daily!C:C)))) | VALUE=0
+C59: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1mou*") | VALUE=77744.08
+D59: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1mou*") | VALUE=66228
+E59: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1mou*") | VALUE=100
+F59: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1mou*") | VALUE=57
+J61: FORMULA=TODAY()-1 | VALUE=46237
+D63: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(""15VBe5KEzEzpSy5yTh5ZY3VBOqPxB5C-fhbeWnATVoW4"",""สรุป NEW USER!d36:e36"")"),2) | VALUE=2
+E63: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D64: FORMULA=Member!Q5 | VALUE=2
+D65: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1mou*", Daily!C:C)))) | VALUE=0
+C75: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1sd*") | VALUE=2350340.15
+D75: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1sd*") | VALUE=1825545
+E75: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1sd*") | VALUE=2845.01
+F75: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1sd*") | VALUE=1198
+J77: FORMULA=TODAY()-1 | VALUE=46237
+D79: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(""15VBe5KEzEzpSy5yTh5ZY3VBOqPxB5C-fhbeWnATVoW4"",""สรุป NEW uSER!H4:I7"")"),0) | VALUE=0
+E79: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D80: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+E80: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D81: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),25) | VALUE=25
+E81: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),5) | VALUE=5
+D82: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+E82: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+D83: FORMULA=Member!Q6 | VALUE=76
+D84: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1sd*", Daily!C:C)))) | VALUE=0
+C93: FORMULA=SUMIFS(Overview!B:B,Overview!A:A,"ufac1za*") | VALUE=318920.55
+D93: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1za*") | VALUE=3212.65
+E93: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1za*") | VALUE=170464
+F93: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1za*") | VALUE=0
+G93: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1za*") | VALUE=222
+H93: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1za", Member!G:G)) )) | VALUE=4
+I93: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1za*", Daily!C:C)))) | VALUE=0
+K93: FORMULA=COUNTA(Member!I2:I132) | VALUE=131
+L93: FORMULA=COUNTIF(Member!I:I, "Approve") | VALUE=173
+M93: FORMULA=COUNTIF(Member!I:I, "Reject") | VALUE=252
+N93: FORMULA=COUNTA(Daily!A2:A132) - 'ส่งงาน Report'!L93 | VALUE=-42
+C94: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1zd*") | VALUE=91860.37
+D94: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1zd*") | VALUE=0
+E94: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1zd*") | VALUE=78798
+F94: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1zd*") | VALUE=0
+G94: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1zd*") | VALUE=24
+H94: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1zd", Member!G:G)) )) | VALUE=0
+I94: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zd*", Daily!C:C)))) | VALUE=0
+C95: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1zg*") | VALUE=37354.77
+D95: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1zg*") | VALUE=0
+E95: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1zg*") | VALUE=41817
+F95: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1zg*") | VALUE=0
+G95: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1zg*") | VALUE=41
+H95: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1zg", Member!G:G)) )) | VALUE=0
+I95: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zg*", Daily!C:C)))) | VALUE=0
+C96: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1zj*") | VALUE=350904.06
+D96: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1zj*") | VALUE=3855
+E96: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1zj*") | VALUE=288586
+F96: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1zj*") | VALUE=2450
+G96: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1zj*") | VALUE=155
+H96: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1zj", Member!G:G)) )) | VALUE=0
+I96: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zj*", Daily!C:C)))) | VALUE=0
+C97: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1zm*") | VALUE=32016.01
+D97: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1zm*") | VALUE=100.01
+E97: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1zm*") | VALUE=32993
+F97: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1zm*") | VALUE=8
+G97: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1zm*") | VALUE=38
+H97: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1zm", Member!G:G)) )) | VALUE=0
+I97: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zm*", Daily!C:C)))) | VALUE=0
+C98: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1zp*") | VALUE=4898.05
+D98: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1zp*") | VALUE=948.05
+E98: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1zp*") | VALUE=1601
+F98: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1zp*") | VALUE=0
+G98: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1zp*") | VALUE=24
+H98: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1zp", Member!G:G)) )) | VALUE=0
+I98: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zp*", Daily!C:C)))) | VALUE=0
+C99: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1zs*") | VALUE=500
+D99: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1zs*") | VALUE=0
+E99: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1zs*") | VALUE=1500
+F99: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1zs*") | VALUE=0
+G99: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1zs*") | VALUE=1
+H99: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1zs", Member!G:G)) )) | VALUE=0
+I99: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zs*", Daily!C:C)))) | VALUE=0
+C101: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1prb*") | VALUE=520456.67000000004
+D101: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1prb*") | VALUE=11493
+E101: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1prb*") | VALUE=693336
+F101: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1prb*") | VALUE=100
+G101: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1prb*") | VALUE=213
+H101: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1prb", Member!G:G)) )) | VALUE=0
+I101: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1prb*", Daily!C:C)))) | VALUE=0
+K101: FORMULA=COUNTA(Daily!I2:I132)-M101 | VALUE=131
+C102: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1pra*") | VALUE=73290.57
+D102: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1pra*") | VALUE=0
+E102: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1pra*") | VALUE=66545
+F102: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1pra*") | VALUE=300
+G102: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1pra*") | VALUE=46
+H102: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1pra", Member!G:G)) )) | VALUE=0
+I102: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1pra*", Daily!C:C)))) | VALUE=0
+C103: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1hoa*") | VALUE=557795.12
+D103: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1hoa*") | VALUE=1056
+E103: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1hoa*") | VALUE=435846
+F103: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1hoa*") | VALUE=425
+G103: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1hoa*") | VALUE=373
+H103: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1hoa", Member!G:G)) )) | VALUE=0
+I103: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1hoa*", Daily!C:C)))) | VALUE=0
+C104: FORMULA=SUMIFS(Overview!B:B,Overview!$A:$A,"ufac1mova*") | VALUE=60541.43
+D104: FORMULA=SUMIFS(Daily!H:H,Daily!C:C,"ufac1mova*") | VALUE=590
+E104: FORMULA=SUMIFS(Overview!C:C,Overview!$A:$A,"ufac1mova*") | VALUE=48450
+F104: FORMULA=SUMIFS(Overview!F:F,Overview!$A:$A,"ufac1mova*") | VALUE=0
+G104: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1mova*") | VALUE=16
+H104: FORMULA=SUMPRODUCT((Member!I:I="Approve") * (ISNUMBER(SEARCH("ufac1mova", Member!G:G)) )) | VALUE=2
+I104: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1mova*", Daily!C:C)))) | VALUE=0
+
+=== Active Report ALL FORMULAS ===
+C6: FORMULA=SUMPRODUCT(--(ISNUMBER(SEARCH("ufac1sg", Daily!C:C)) + ISNUMBER(SEARCH("ufac1hoa", Daily!C:C)) + ISNUMBER(SEARCH("ufac1mov", Daily!C:C)))) | VALUE=132
+D6: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1sg*")
++SUMIFS(Active!B:B,Active!$A:$A,"ufac1mova*")
++SUMIFS(Active!B:B,Active!$A:$A,"ufac1hoa*") | VALUE=5481
+E6: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1sg*")+SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1mov*")+SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1hoa*")+SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"gpc1sgb*")+SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"uinfo*") | VALUE=5779
+F6: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1sg*")+SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1mova1")+SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1hoa1") | VALUE=73308338.05
+G6: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1sg*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1sg*")+SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1mova1*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1mova1*")+SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1hoa1*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1hoa1*") | VALUE=-1109634.58
+J6: FORMULA=COUNTA(Daily!A2:A1000) | VALUE=491
+K6: FORMULA=SUM(Active!B2:B280) | VALUE=7699
+M6: FORMULA=SUM('Win-Lose Agent'!C2:C310) | VALUE=8027
+C7: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1st*", Daily!C:C)))) | VALUE=0
+D7: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1st*") | VALUE=188
+E7: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1sta*") | VALUE=199
+F7: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1st*") | VALUE=1799248.34
+G7: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1st*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1st*") | VALUE=-136709.37000000002
+C8: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1pp*", Daily!C:C)))) | VALUE=0
+D8: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1pp*") | VALUE=11
+E8: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1pp*") | VALUE=10
+F8: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1pp*") | VALUE=83909.16
+G8: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1pp*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1pp*") | VALUE=12235.32
+C9: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1mou*", Daily!C:C)))) | VALUE=0
+D9: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1mou*") | VALUE=57
+E9: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1moua*") | VALUE=60
+F9: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1moua*") | VALUE=388199.19
+G9: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1moua*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1moua*") | VALUE=-26530.05
+C10: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1sd*", Daily!C:C)))) | VALUE=0
+D10: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1sd*") | VALUE=1198
+E10: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1sd*") | VALUE=1238
+F10: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1sd*") | VALUE=13638728.399999999
+G10: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1sd*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1sd*") | VALUE=-271208.81
+C11: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1pra*", Daily!C:C)))) | VALUE=0
+D11: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1pra*") | VALUE=46
+E11: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1pra*") | VALUE=54
+F11: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1pra*") | VALUE=187535.16
+G11: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1pra*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1pra*") | VALUE=-16332.76
+C12: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1prb*", Daily!C:C)))) | VALUE=0
+D12: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1prb*") | VALUE=213
+E12: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1prb*") | VALUE=188
+F12: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1prb*") | VALUE=3096488.49
+G12: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1prb*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1prb*") | VALUE=64856.44
+J12: FORMULA=E6 | VALUE=5779
+K12: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(""https://docs.google.com/spreadsheets/d/1WaAg0XdZloB1Ehex9LshSCDoZmc5Zl2R8dtDSMbkV88/edit?gid=98566414#gid=98566414"",""สรุปยอดเดิมพัน!R2:R8"")"),43) | VALUE=43
+L12: FORMULA=C6 | VALUE=132
+M12: FORMULA=F6 | VALUE=73308338.05
+N12: FORMULA=G6 | VALUE=-1109634.58
+C13: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1z*", Daily!C:C)))) | VALUE=0
+D13: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1z*") | VALUE=505
+E13: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1z*") | VALUE=499
+F13: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1z*") | VALUE=3845289.1100000013
+G13: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1z*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1z*") | VALUE=-238750.57000000004
+J13: FORMULA=E7 | VALUE=199
+K13: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+L13: FORMULA=C7 | VALUE=0
+M13: FORMULA=F7 | VALUE=1799248.34
+N13: FORMULA=G7 | VALUE=-136709.37000000002
+C14: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1hoa*", Daily!C:C)))) | VALUE=0
+D14: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1hoa*") | VALUE=373
+E14: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1hoa*") | VALUE=397
+F14: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1hoa*") | VALUE=2859012.85
+G14: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1hoa*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1hoa*") | VALUE=-93764.25
+J14: FORMULA=E8 | VALUE=10
+K14: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+L14: FORMULA=C8 | VALUE=0
+M14: FORMULA=F8 | VALUE=83909.16
+N14: FORMULA=G8 | VALUE=12235.32
+C15: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1mov*", Daily!C:C)))) | VALUE=0
+D15: FORMULA=SUMIFS(Active!B:B,Active!$A:$A,"ufac1mov*") | VALUE=16
+E15: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1mova*") | VALUE=17
+F15: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1mov*") | VALUE=412500.3
+G15: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1mova*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1mova*") | VALUE=-12977.460000000001
+J15: FORMULA=E9 | VALUE=60
+K15: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),1) | VALUE=1
+L15: FORMULA=C9 | VALUE=0
+M15: FORMULA=F9 | VALUE=388199.19
+N15: FORMULA=G9 | VALUE=-26530.05
+J16: FORMULA=E10 | VALUE=1238
+K16: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),36) | VALUE=36
+L16: FORMULA=C10 | VALUE=0
+M16: FORMULA=F10 | VALUE=13638728.399999999
+N16: FORMULA=G10 | VALUE=-271208.81
+J19: FORMULA=SUM(J12:J16) | VALUE=7286
+K19: FORMULA=SUM(K12:K16) | VALUE=80
+L19: FORMULA=SUM(L12:L16) | VALUE=132
+M19: FORMULA=SUM(M12:M16) | VALUE=89218423.13999999
+N19: FORMULA=SUM(N12:N16) | VALUE=-1531847.4900000002
+C22: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1za*", Daily!C:C)))) | VALUE=0
+D22: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1za*") | VALUE=219
+J22: FORMULA=E11 | VALUE=54
+K22: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("IMPORTRANGE(""https://docs.google.com/spreadsheets/d/1WaAg0XdZloB1Ehex9LshSCDoZmc5Zl2R8dtDSMbkV88/edit?gid=98566414#gid=98566414"",""สรุปยอดเดิมพัน!R10:R18"")"),0) | VALUE=0
+L22: FORMULA=C11 | VALUE=0
+M22: FORMULA=F11 | VALUE=187535.16
+N22: FORMULA=G11 | VALUE=-16332.76
+C23: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zd*", Daily!C:C)))) | VALUE=0
+D23: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zd*") | VALUE=25
+J23: FORMULA=E12 | VALUE=188
+K23: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),47) | VALUE=47
+L23: FORMULA=C12 | VALUE=0
+M23: FORMULA=F12 | VALUE=3096488.49
+N23: FORMULA=G12 | VALUE=64856.44
+C24: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zg*", Daily!C:C)))) | VALUE=0
+D24: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zg*") | VALUE=45
+J24: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1za*") | VALUE=219
+K24: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),16) | VALUE=16
+L24: FORMULA='ส่งงาน Report'!I93 | VALUE=0
+M24: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1za*") | VALUE=1589823.38
+N24: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1za*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1za*") | VALUE=-262160.33999999997
+C25: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zj*", Daily!C:C)))) | VALUE=0
+D25: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zj*") | VALUE=152
+J25: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zd*") | VALUE=25
+K25: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),1) | VALUE=1
+L25: FORMULA='ส่งงาน Report'!I94 | VALUE=0
+M25: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1zd*") | VALUE=432314.5
+N25: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1zd*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1zd*") | VALUE=32003.260000000002
+C26: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zm*", Daily!C:C)))) | VALUE=0
+D26: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zm*") | VALUE=40
+J26: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zg*") | VALUE=45
+K26: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+L26: FORMULA='ส่งงาน Report'!I95 | VALUE=0
+M26: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1zg*") | VALUE=178485.76
+N26: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1zg*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1zg*") | VALUE=3250.0299999999993
+C27: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zp*", Daily!C:C)))) | VALUE=0
+D27: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zp*") | VALUE=17
+J27: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zj*") | VALUE=152
+K27: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),2) | VALUE=2
+L27: FORMULA='ส่งงาน Report'!I96 | VALUE=0
+M27: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1zj*") | VALUE=1504796.23
+N27: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1zj*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1zj*") | VALUE=-10644.209999999997
+C28: FORMULA=SUMPRODUCT((ISNUMBER(SEARCH("ufac1zs*", Daily!C:C)))) | VALUE=0
+D28: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zs*") | VALUE=1
+J28: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zm*") | VALUE=40
+K28: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),1) | VALUE=1
+L28: FORMULA='ส่งงาน Report'!I97 | VALUE=0
+M28: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1zm*") | VALUE=115595.13999999998
+N28: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1zm*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1zm*") | VALUE=-1557.1100000000001
+J29: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zp*") | VALUE=17
+K29: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+L29: FORMULA='ส่งงาน Report'!I98 | VALUE=0
+M29: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1zp*") | VALUE=24215.1
+N29: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1zp*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1zp*") | VALUE=416.20999999999987
+J30: FORMULA=SUMIFS('Win-Lose Agent'!C:C,'Win-Lose Agent'!B:B,"ufac1zs*") | VALUE=1
+K30: FORMULA=IFERROR(__xludf.DUMMYFUNCTION("""COMPUTED_VALUE"""),0) | VALUE=0
+L30: FORMULA='ส่งงาน Report'!I99 | VALUE=0
+M30: FORMULA=SUMIFS('Win-Lose Agent'!F:F,'Win-Lose Agent'!B:B,"ufac1zs*") | VALUE=59
+N30: FORMULA=SUMIFS('Win-Lose Agent'!G:G,'Win-Lose Agent'!B:B,"ufac1zs*")+SUMIFS('Win-Lose Agent'!H:H,'Win-Lose Agent'!B:B,"ufac1zs*") | VALUE=-58.41
+J31: FORMULA=SUM(J22:J30) | VALUE=741
+K31: FORMULA=SUM(K22:K30) | VALUE=67
+L31: FORMULA=SUM(L22:L30) | VALUE=0
+M31: FORMULA=SUM(M22:M30) | VALUE=7129312.759999999
+N31: FORMULA=SUM(N22:N30) | VALUE=-190226.88999999996
+J32: FORMULA=J19+J31 | VALUE=8027
+K32: FORMULA=K19+K31 | VALUE=147
+L32: FORMULA=L31+L19 | VALUE=132
+M32: FORMULA=M19+M31 | VALUE=96347735.89999999
+N32: FORMULA=N19+N31 | VALUE=-1722074.3800000001
+
+=== ส่งงาน Report FULL DATA (all rows) ===
+Row 4: ["","","ส่งงาน SEO E","","","","","","","","","","","","","","",""]
+Row 6: ["","","ยอดฝาก","ยอดถอน","ยอดโบนัส","สมาชิกใช้งาน\r\nฝาก-ถอน","สมาชิก","","","","","","","","","","",""]
+Row 8: ["","",11899958.589999998,9733153,10720,5481,"-","","","","","","","","","","",""]
+Row 10: ["","","ส่งงานยอดทัก/สมัครของไลน์   SEO E","","","","","","",46237,"","","","","","","",""]
+Row 11: ["","","Line @","สมัคร","ตามสมัคร","ทัก","รอโอน","ไม่มีบัญชี","มิจฉาชีพ","เครดิตฟรี","โปรโมชั่น","ต่างชาติ","โฆษณา\r\n โปรโมท","อื่นๆ","ยอดคนทัก : คน","","",""]
+Row 12: ["",""," @ucompanyv1",15,5,"เช็กใน Dropbox","","","","","","","","","","","",""]
+Row 13: ["",""," @ugroup",0,0,"","","","","","","","","","","","",""]
+Row 14: ["",""," @ufagroup",5,0,"","","","","","","","","","","","",""]
+Row 15: ["",""," @ufaglobal",0,0,"","","","","","","","","","","","",""]
+Row 16: ["",""," @ucbronze",1,0,"","","","","","","","","","","","",""]
+Row 17: ["",""," @ugroupmovie",0,1,"","","","","","","","","","","","",""]
+Row 18: ["",""," Auto",91,"","","","","","","","","","","","","",""]
+Row 19: ["",""," รวม",132,"","","","","","","","","","","","","",""]
+Row 25: ["","","ส่งงาน SEO PP T","","","","","","ยกเลิกส่งงาน","","","","","","","","",""]
+Row 27: ["","","ยอดฝาก","ยอดถอน","ยอดโบนัส","สมาชิกใช้งาน    ฝาก-ถอน","สมาชิก","","","","","","","","","","",""]
+Row 28: ["","",545783.9,402549,100,188,"","","","","","","","","","","",""]
+Row 30: ["","","ส่งงานยอดทัก/สมัครของไลน์   SEO PP T","","","","","","",46237,"",""," ","","","","",""]
+Row 31: ["","","Line @","สมัคร","ตามสมัคร","ทัก","รอโอน","ไม่มีบัญชี","มิจฉาชีพ","เครดิตฟรี","โปรโมชั่น","ต่างชาติ","โฆษณา\r\n โปรโมท","อื่นๆ","ยอดคนทัก : คน","","",""]
+Row 32: ["",""," @uppt_v1",0,0,"เช็กใน Dropbox","","","","","","","","","","","",""]
+Row 33: ["",""," Auto",0,"","","","","","","","","","","","","",""]
+Row 34: ["",""," รวม",0,"","","","","","","","","","","","","",""]
+Row 40: ["","","ส่งงาน SEO INK","","","","","","","","","","","","","","",""]
+Row 42: ["","","ยอดฝาก","ยอดถอน","ยอดโบนัส","สมาชิกใช้งาน    ฝาก-ถอน","สมาชิก","","","","","","","","","","",""]
+Row 43: ["","",12228.14,17490,0,11,"","","","","","","","","","","",""]
+Row 45: ["","","ส่งงานยอดทัก/สมัครของไลน์   SEO PP","","","","","","",46237,"","","","","","","",""]
+Row 46: ["","","Line @","สมัคร ","ตามสมัคร","ทัก","รอโอน","ไม่มีบัญชี","มิจฉาชีพ","เครดิตฟรี","โปรโมชั่น","ต่างชาติ","โฆษณา\r\n โปรโมท","อื่นๆ","ยอดคนทัก : คน","","",""]
+Row 47: ["",""," @groupvip1",0,0,"เช็กใน Dropbox","","","","","","","","","","","",""]
+Row 48: ["",""," @group.v1",0,0,"","","","","","","","","","","","",""]
+Row 49: ["",""," Auto",0,"","","","","","","","","","","","","",""]
+Row 50: ["",""," รวม",0,"","","","","","","","","","","","","",""]
+Row 56: ["","","ส่งงาน SEO MOU","","","","","","","","","","","","","","",""]
+Row 58: ["","","ยอดฝาก","ยอดถอน","ยอดโบนัส","สมาชิกใช้งาน    ฝาก-ถอน","สมาชิก","","","","","","","","","","",""]
+Row 59: ["","",77744.08,66228,100,57,"","","","","","","","","","","",""]
+Row 61: ["","","ส่งงานยอดทัก/สมัครของไลน์  SEO MOU","","","","","","",46237,"","","","","","","",""]
+Row 62: ["","","Line @","สมัคร ","ตามสมัคร","ทัก","รอโอน","ไม่มีบัญชี","มิจฉาชีพ","เครดิตฟรี","โปรโมชั่น","ต่างชาติ","โฆษณา\r\n โปรโมท","อื่นๆ","ยอดคนทัก : คน","","",""]
+Row 63: ["",""," @ucmou",2,0,"เช็กใน Dropbox","","","","","","","","","","","",""]
+Row 64: ["",""," Auto",2,"","","","","","","","","","","","","",""]
+Row 65: ["",""," รวม",0,"","","","","","","","","","","","","",""]
+Row 72: ["","","ส่งงาน SEO SD","","","","","","","","","","","","","","",""]
+Row 74: ["","","ยอดฝาก","ยอดถอน","ยอดโบนัส","สมาชิกใช้งาน    ฝาก-ถอน","สมาชิก","","","","","","","","","","",""]
+Row 75: ["","",2350340.15,1825545,2845.01,1198,"","","","","","","","","","","",""]
+Row 77: ["","","ส่งงานยอดทัก/สมัครของไลน์   SEO SD2","","","","","","",46237,"","","","","","","",""]
+Row 78: ["","","Line @","สมัคร","ตามสมัคร","ทัก","รอโอน","ไม่มีบัญชี","มิจฉาชีพ","เครดิตฟรี","โปรโมชั่น","ต่างชาติ","โฆษณา\r\n โปรโมท","อื่นๆ","ยอดคนทัก : คน","","",""]
+Row 79: ["",""," @ufabetsh",0,0,"เช็กใน Dropbox","","","","","","","","","","","",""]
+Row 80: ["",""," @u.sh",0,0,"","","","","","","","","","","","",""]
+Row 81: ["",""," @ufa.casa",25,5,"","","","","","","","","","","","",""]
+Row 82: ["",""," @casa-ads",0,0,"","","","","","","","","","","","",""]
+Row 83: ["",""," Auto",76,"","","","","","","","","","","","","",""]
+Row 84: ["",""," รวม",0,"","","","","","","","","","","","","",""]
+Row 90: ["","ส่งงาน MKT","","","","","","","","","ยอดรวมสมัครหน้าเว็บ","","","","","","",""]
+Row 92: ["","Agent","ยอดฝากรวม","ยอดฝากแรก\r\nNew User","ยอดถอน","ยอดโบนัส","สมาชิกใช้งาน    ฝาก-ถอน","Auto","สมัครรวม","","สมัครรวม","สมัครหน้าเว็บ","ยกเลิก","สมัคร Manual","","","",""]
+Row 93: ["","MKT.1 / ZA",318920.55,3212.65,170464,0,222,4,0,"",131,173,252,-42,"","","",""]
+Row 94: ["","MKT.1 / ZD",91860.37,0,78798,0,24,0,0,"","","","","","","","",""]
+Row 95: ["","MKT.2 / ZG",37354.77,0,41817,0,41,0,0,"","","","","","","","",""]
+Row 96: ["","MKT.3 / ZJ",350904.06,3855,288586,2450,155,0,0,"","","","","","","","",""]
+Row 97: ["","MKT.4 / ZM",32016.01,100.01,32993,8,38,0,0,"","","","","","","","",""]
+Row 98: ["","MKT.5 / ZP",4898.05,948.05,1601,0,24,0,0,"","ยอดรวมสมัครรวม","","","","","","",""]
+Row 99: ["","MKT.5 / ZS",500,0,1500,0,1,0,0,"","","","","","","","",""]
+Row 100: ["","","","","","","","","","","Register","","Update User , ย้าย User\r\n, สมัครผิด","","","","",""]
+Row 101: ["","PRB1",520456.67000000004,11493,693336,100,213,0,0,"",131,"","","","","","",""]
+Row 102: ["","PRA1",73290.57,0,66545,300,46,0,0,"","","","","","","","",""]
+Row 103: ["","HOA1",557795.12,1056,435846,425,373,0,0,"","","","","","","","",""]
+Row 104: ["","MOVA1",60541.43,590,48450,0,16,2,0,"","","","","","","","",""]
+
+=== Active Report FULL DATA (all rows) ===
+Row 2: ["","ACTIVE รายวัน","","","","","","","ACTIVE รายวัน","","","","","","","","","","","","","","",""]
+Row 4: ["","Agent","New User","User ฝากถอน","User เดิมพัน","ยอดเดิมพัน","Profit","","Agent","New User","User ฝากถอน","USER เคลื่อนไหว","User เดิมพัน","","","","","","","","","","",""]
+Row 6: ["","SEO E",132,5481,5779,73308338.05,-1109634.58,"","ALL",491,7699,"-",8027,"","","","","","","","","","",""]
+Row 7: ["","SEO PP T",0,188,199,1799248.34,-136709.37000000002,"","","","","","","","","","","","","","","","",""]
+Row 8: ["","SEO PP",0,11,10,83909.16,12235.32,"","UCOMPANY","","","","","","","","","","","","","","",""]
+Row 9: ["","MOUA1",0,57,60,388199.19,-26530.05,"","ชื่อ","User เดิมพัน","","NEW USER","ยอดเดิมพัน","","","","","","","","","","",""]
+Row 10: ["","SEO SD",0,1198,1238,13638728.399999999,-271208.81,"","","ACTIVE\r\n","","NEW MEMBER","TurnOver","ผลต่าง","","","","","","","","","",""]
+Row 11: ["","PRA1",0,46,54,187535.16,-16332.76,"","","ACTIVE\r\n(ทั้งหมด)","ACTIVE\r\n(NEW USER)","สมัครจริง","","","","","","","","","","","",""]
+Row 12: ["","PRB",0,213,188,3096488.49,64856.44,"","E - เกียร์ โก",5779,43,132,73308338.05,-1109634.58,"","","","","","","","","",""]
+Row 13: ["","MKT",0,505,499,3845289.1100000013,-238750.57000000004,"","PP T - เทียร์",199,0,0,1799248.34,-136709.37000000002,"","","","","","","","","",""]
+Row 14: ["","HOA1",0,373,397,2859012.85,-93764.25,"","SD - PP พี่โจ้-พี่มิ้น",10,0,0,83909.16,12235.32,"","","","","","","","","",""]
+Row 15: ["","MOVA1",0,16,17,412500.3,-12977.460000000001,"","SEO MOU",60,1,0,388199.19,-26530.05,"","","","","","","","","",""]
+Row 16: ["","","Daily","Active","Win-Lose Agent","","","","SD - ดิส",1238,36,0,13638728.399999999,-271208.81,"","","","","","","","","",""]
+Row 17: ["","","","","","","","","INK PP พี่โจ้-พี่มิ้น","","","","","","","","","","","","","","",""]
+Row 18: ["","","","","","","","","ING PP พี่นัทอาจารย์","","","","","","","","","","","","","","",""]
+Row 19: ["","","","","","","","","MYUFA (ไม่รวม ing&ink)",7286,80,132,89218423.13999999,-1531847.4900000002,"","","","","","","","","",""]
+Row 20: ["","ACTIVE เดิมพัน MKT","","","","","","","","","","","","","","","","","","","","","",""]
+Row 21: ["","Agent","New User","User เดิมพัน","","","","","ชื่อ","ACTIVE\r\n(ทั้งหมด)","ACTIVE\r\n(NEW USER)","สมัครจริง","TurnOver","ผลต่าง","","","","","","","","","",""]
+Row 22: ["","ZA",0,219,"","","","","PRA",54,0,0,187535.16,-16332.76,"","","","","","","","","",""]
+Row 23: ["","ZD",0,25,"","","","","PRB Center",188,47,0,3096488.49,64856.44,"","","","","","","","","",""]
+Row 24: ["","ZG",0,45,"","","","","GM โกพล (ZA)",219,16,0,1589823.38,-262160.33999999997,"","","","","","","","","",""]
+Row 25: ["","ZJ",0,152,"","","","","GM โกพล (ZD)",25,1,0,432314.5,32003.260000000002,"","","","","","","","","",""]
+Row 26: ["","ZM",0,40,"","","","","GM เปา",45,0,0,178485.76,3250.0299999999993,"","","","","","","","","",""]
+Row 27: ["","ZP",0,17,"","","","","GM เอ",152,2,0,1504796.23,-10644.209999999997,"","","","","","","","","",""]
+Row 28: ["","ZS",0,1,"","","","","GM แม็ค",40,1,0,115595.13999999998,-1557.1100000000001,"","","","","","","","","",""]
+Row 29: ["","","","","","","","","GM โต้ง (ZP)",17,0,0,24215.1,416.20999999999987,"","","","","","","","","",""]
+Row 30: ["","","","","","","","","GM โต้ง (ZS)",1,0,0,59,-58.41,"","","","","","","","","",""]
+Row 31: ["","","","","","","","","รวม",741,67,0,7129312.759999999,-190226.88999999996,"","","","","","","","","",""]
+Row 32: ["","","","","","","","","รวม SEO+MKT",8027,147,132,96347735.89999999,-1722074.3800000001,"","","","","","","","","",""]
